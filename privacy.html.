@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gecko Backup - Privacy Policy</title>
+    <style>
+        body {
+            background: #0d1117;
+            color: #e6edf3;
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.7;
+        }
+        h1, a { color: #3fb950; }
+    </style>
+</head>
+<body>
+    <h1>Gecko Backup - Privacy Policy</h1>
+
+    <p>Effective date: December 11, 2026</p>
+
+    <h2>Purpose</h2>
+    <p>Gecko Backup is a private backup and recovery
+    utility operated by Gecko Corp.</p>
+
+    <h2>Google Drive Access</h2>
+    <p>The application uses the Google Drive API to
+    create, retrieve, manage and delete backup files
+    created by the application.</p>
+
+    <h2>Data Security</h2>
+    <p>Backup contents are encrypted before being
+    transferred to Google Drive.</p>
+
+    <h2>Data Usage and Sharing</h2>
+    <p>Google user data is used exclusively for backup
+    and recovery operations. It is not sold, used for
+    advertising or used to train AI models.</p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>Backup retention is controlled by the account
+    owner. Backup files can be deleted by the owner,
+    and application access can be revoked through
+    Google Account settings.</p>
+
+    <h2>Contact</h2>
+    <p><a href="https://github.com/gecko-infra">
+    Gecko Corp on GitHub</a></p>
+
+    <p><a href="index.html">Return to homepage</a></p>
+</body>
+</html>
